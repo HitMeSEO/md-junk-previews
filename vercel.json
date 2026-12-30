@@ -1,0 +1,28 @@
+{
+  "rewrites": [
+    { "source": "/talkin-scrap-junk-removal", "destination": "/talkin-scrap-junk-removal/index.html" },
+    { "source": "/talkin-scrap-junk-removal/", "destination": "/talkin-scrap-junk-removal/index.html" },
+    { "source": "/lips-hauling", "destination": "/lips-hauling/index.html" },
+    { "source": "/lips-hauling/", "destination": "/lips-hauling/index.html" },
+    { "source": "/ko-junk-removal-and-hauling", "destination": "/ko-junk-removal-and-hauling/index.html" },
+    { "source": "/ko-junk-removal-and-hauling/", "destination": "/ko-junk-removal-and-hauling/index.html" },
+    { "source": "/dependability-junk-removal-and-hauling", "destination": "/dependability-junk-removal-and-hauling/index.html" },
+    { "source": "/dependability-junk-removal-and-hauling/", "destination": "/dependability-junk-removal-and-hauling/index.html" },
+    { "source": "/strong-haul-junk-removal", "destination": "/strong-haul-junk-removal/index.html" },
+    { "source": "/strong-haul-junk-removal/", "destination": "/strong-haul-junk-removal/index.html" },
+    { "source": "/sams-small-hauling-services", "destination": "/sams-small-hauling-services/index.html" },
+    { "source": "/sams-small-hauling-services/", "destination": "/sams-small-hauling-services/index.html" },
+    { "source": "/junk-b-gone", "destination": "/junk-b-gone/index.html" },
+    { "source": "/junk-b-gone/", "destination": "/junk-b-gone/index.html" },
+    { "source": "/junks-today", "destination": "/junks-today/index.html" },
+    { "source": "/junks-today/", "destination": "/junks-today/index.html" },
+    { "source": "/haul-a-lujah-junk-removal", "destination": "/haul-a-lujah-junk-removal/index.html" },
+    { "source": "/haul-a-lujah-junk-removal/", "destination": "/haul-a-lujah-junk-removal/index.html" },
+    { "source": "/buppert-junk-removal", "destination": "/buppert-junk-removal/index.html" },
+    { "source": "/buppert-junk-removal/", "destination": "/buppert-junk-removal/index.html" },
+    { "source": "/ax-hill-junk-removal-demolition", "destination": "/ax-hill-junk-removal-demolition/index.html" },
+    { "source": "/ax-hill-junk-removal-demolition/", "destination": "/ax-hill-junk-removal-demolition/index.html" },
+    { "source": "/bobs-hauling", "destination": "/bobs-hauling/index.html" },
+    { "source": "/bobs-hauling/", "destination": "/bobs-hauling/index.html" }
+  ]
+}
